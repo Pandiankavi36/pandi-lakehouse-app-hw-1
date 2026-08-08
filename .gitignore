@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Environment variables (just in case)
+.env
+.env.local
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databricks (local)
+.databricks/
+
+# Never commit secrets or passwords
+*secret*.txt
+*password*.txt
+*credentials*.txt
